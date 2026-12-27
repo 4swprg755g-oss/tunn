@@ -1,0 +1,43 @@
+name: MidnightInfinity
+options:
+  bundleIdPrefix: com.tuan2319v
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  MidnightInfinity:
+    type: application
+    platform: iOS
+    sources:
+      - path: overrides/ThreeOneOSFive
+        excludes:
+          - Tests
+      - path: Generated
+      - path: Resources
+        buildPhase: resources
+    dependencies:
+      - sdk: QuickLook.framework
+      - sdk: AVFoundation.framework
+      - sdk: SceneKit.framework
+      - sdk: JavaScriptCore.framework
+      - sdk: MultipeerConnectivity.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tuan2319v.midnight.infinity
+        PRODUCT_NAME: MidnightInfinity
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        MARKETING_VERSION: "9.3"
+        CURRENT_PROJECT_VERSION: "93"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Infinty.plist
+        INFOPLIST_KEY_CFBundleDisplayName: "3105 Infinity"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIFileSharingEnabled: YES
+        INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait"
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGNING_ALLOWED: NO
